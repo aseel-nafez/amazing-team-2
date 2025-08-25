@@ -1,0 +1,14 @@
+.team{
+    
+    text-align: center;
+}
+
+.user{
+     float:left;
+     width: 33%;
+
+}
+
+.clearfix{
+    clear: left;
+}
